@@ -7,10 +7,8 @@
 <img height="250" width="850" src="https://i.pinimg.com/originals/bd/56/5d/bd565dcc0a556add0b0a0ed6b26d686e.gif"/>
 <p></p>
 
--📖 Bacharel Sistema de Informação <br>
--💻 Desenvolvedor <br>
--👨🏽‍🦱 Pronouns: ele/dele he/him <br>
--🎯 Procurando por Jobs  <br>
+-💻 Software Develloper <br>
+-🎯 Open to Works  <br>
 
 E-mail: weslleysantosdev@gmail.com
 
